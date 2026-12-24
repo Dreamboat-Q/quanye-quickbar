@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">快捷悬浮条</string>
+    <string name="service_label">快捷悬浮条</string>
+    <string name="service_desc">只在打开超级小爱或本应用时，在输入框上方显示一排 5 个圆形快捷按钮，点击直接打开对应 App；离开时跟随窗口动效淡出，不读取屏幕内容。</string>
+</resources>
